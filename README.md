@@ -17,7 +17,7 @@ using local models through Ollama.
 - Python
 - Streamlit
 - Ollama (chat model: qwen2.5:7b, embedding model: nomic-embed-text)
-- ChromaDB (vector database)
+- Custom JSON vector store with cosine similarity
 - pypdf
 
 ## How to Run
